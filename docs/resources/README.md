@@ -45,6 +45,7 @@ A curated list of useful resources to learn and practice German, including YouTu
 | [DeepL](https://www.deepl.com/translator) | Website / App | High-quality translation tool, better than Google Translate for context and grammar. |
 | [Scribbr](https://www.scribbr.de/) | Website | Guides and articles explaining German grammar, tenses, and writing in a clear and structured way. |
 | [Lingolia German Grammar](https://deutsch.lingolia.com/de/grammatik) | Website | Clear explanations of German grammar with examples and exercises. |
+| [Klarweg](https://klarweg.co/) | Website | German courses from A1 to C2 with Hindi explanations, colour-coded grammar and audio for every word. First chapter of each level is free; full levels are paid. |
 
 ---
 
